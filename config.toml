@@ -1,7 +1,7 @@
 # Site settings
 languageCode = "en-us"
 defaultContentLanguage = "en-us"
-title = "petsit.io"
+title = "walkieswithromi.com"
 baseurl = "https://petsit.io/"
 #theme = "hugo-agency-theme"
 paginate = 10
@@ -17,7 +17,7 @@ googleAnalytics = "G-ES3M0G4406"
   archive = "archives"
 
 [params]
-  title = "petsit.io"
+  title = "walkieswithromi.com"
   site_author = "Marc Cohen"
   # You can use Markdown syntax for urls [text](//url.to/source) or
   # most longer texts.
@@ -57,7 +57,7 @@ googleAnalytics = "G-ES3M0G4406"
 
   # Navigation
   [params.navigation]
-    brand = "petsit.io"
+    brand = "walkieswithromi.com"
     # Optional logo as brand stored in img/
     #logo = "petsit.png"
     mission = "Mission"
@@ -86,7 +86,7 @@ googleAnalytics = "G-ES3M0G4406"
   [params.hero]
     # To change the background image of the hero, replace 'header-bg.jpg' in
     # the 'static/img' folder.
-    title = "petsit.io"
+    title = "walkieswithromi.com"
     subtitle = "Loving and Reliable Petsitting Service"
     buttonText = "Tell me more"
 
