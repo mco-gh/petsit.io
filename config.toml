@@ -1,8 +1,10 @@
 # Site settings
 languageCode = "en-us"
 defaultContentLanguage = "en-us"
-title = "walkieswithromi.com"
-baseurl = "https://petsit.io/"
+title = "Walkies with Romi | Dog walking and pet sitting in North London"
+baseurl = "https://walkieswithromi.com/"
+# There are no tags or categories, so don't publish (and list for Google) empty pages for them.
+disableKinds = ["taxonomy", "term"]
 #theme = "hugo-agency-theme"
 paginate = 10
 # Enter your tracking code to enable Google Analytics
@@ -29,8 +31,8 @@ googleAnalytics = "G-ES3M0G4406"
 
   # To provide some metadata for search engines feel free to add a few
   # information about you and your website.
-  name = "Your name"
-  description = "Your description"
+  name = "Walkies with Romi"
+  description = "Friendly, reliable dog walking, dog sitting and cat sitting in Camden, Hampstead, Belsize Park, Primrose Hill and nearby. DBS checked and fully insured."
 
   # Link custom assets relative to /static
   custom_css = []
@@ -146,7 +148,7 @@ My mission is to provide your beloved friend with a wonderful time and deliver y
     subtitle = ""
     description = """
 <span style="font-size: 20px">
-I am an experienced cat and dog walker/sitter. I look after my four legged clients as if they are my own. I live in Camden and would be happy to help if you live  in Hampstead, Belize Park, Kentish Town, Primrose Hill, Camden Town, Gospel Oak, South End Green, Highgate, St.Johns Wood or Crouch End. For your peace of mind, I am DBS checked, fully insured, and can provide additional references.
+I am an experienced cat and dog walker/sitter. I look after my four legged clients as if they are my own. I live in Camden and would be happy to help if you live in Hampstead, Belsize Park, Kentish Town, Primrose Hill, Camden Town, Gospel Oak, South End Green, Highgate, St John's Wood or Crouch End. For your peace of mind, I am DBS checked, fully insured, and can provide additional references.
 </span>
       """
 
